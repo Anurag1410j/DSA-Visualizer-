@@ -1,0 +1,8 @@
+{
+  "name": "SpiderDSA",
+  "description": "Interactive Spider-Man themed Data Structures and Algorithms visualizer for sorting, searching, binary trees, and graph pathfinding with custom inputs and live code tracing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
